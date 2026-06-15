@@ -4,6 +4,10 @@ Havruta is a daily Talmud study companion that argues with you. It follows the d
 
 **Live at:** https://oranburg.law/havruta/
 
+## Why this stack
+
+Havruta is built with React, Vite, and a progressive web app shell, and that choice is deliberate. It is an interactive study app, not a content page: it holds state across a study session, talks to live text APIs, runs an arguing study partner, and is headed for the Apple and Android app stores. An installable, offline-capable web app is the right base for that path, which is why it is React plus Vite plus PWA rather than the static Astro stack the content sites use. Havruta is the outlier in the family for the same reason: it does not yet use the shared Oranburg design system or carry a breadcrumb back to oranburg.law. Aligning it with the family design system is tracked as an open issue.
+
 ## Credits
 
 - Concept and architecture: Seth C. Oranburg, as developed in *Judgment Proof* (Judgment Proof Press)
